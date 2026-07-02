@@ -1,0 +1,16 @@
+Package: mothsurvey.data
+Title: Toy Light-Trap Moth Counts
+Version: 0.1.0
+Authors@R:
+    person("Neil", "Birrell", email = "nbir012@aucklanduni.ac.nz",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-7961-1626"))
+Description: A tiny toy dataset of light-trap moth counts, used to
+    demonstrate how to build an R data package.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 3.5)
+Imports: tibble
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.0.0
